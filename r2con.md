@@ -47,6 +47,8 @@ Barcelona is considered as a safe city. Like in any bigger city watch out for pi
 ## General information
 Please refer to the [official conf website](https://www.radare.org/con/2018/competitions.html) for an overview. r2competitions chat: https://t.me/r2con2018competitions
 
+The CTF can be found [here](https://ctf.radare.org)
+
 ## r2wars bots using r2 only (2con 2017 mode):
 For developing and debugging purpose I use the following script (linux/bash, assuming 32bit x86):
 ```
