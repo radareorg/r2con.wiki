@@ -41,7 +41,7 @@ Barcelona is considered as a safe city. Like in any bigger city watch out for pi
 - You are welcome to bring some of your hacking gear, exotic hardware and whatnot fits in
 - If you got bring some of the nice stickers so you can exchange with other attendees
 - Power Strips and WiFi will be provided, no need for bringing your own networking equipment
-- TODO: Coffee? Will it be provided or is it best to get before the training (there are nearby càfes and a starbucks)
+- Coffee and snacks are also being provided 
 
 # Competitions
 ## General information
