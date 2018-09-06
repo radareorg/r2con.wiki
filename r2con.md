@@ -54,7 +54,7 @@ For developing and debugging purpose I use the following script (linux/bash, ass
 ```
 #!/bin/bash
 # usage: ./this.sh <warriorcode.asm>
-echo "aei;aeim;waf  @ 100; aer PC=100; aer SP=SP+100qq;Vpp"
+echo "aei;aeim;waf $1 @ 100; aer PC=100; aer SP=SP+100qq;Vpp"
 radare2 -a x86 -b 32 malloc://1024
 ```
 With this you don't even need to understand anything about radare2 at all: Just copy-paste the output from the echo line into the freshly started radare2 prompt and you can step/debug it by pressing "s". Usage: Set the Filename of your warrior source code as parameter $1.
