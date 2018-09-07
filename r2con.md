@@ -50,8 +50,8 @@ Please refer to the [official conf website](https://www.radare.org/con/2018/comp
 The CTF can be found [here](https://ctf.radare.org)
 
 ## r2wars bots using r2 only (2con 2017 mode):
-For developing and debugging purpose we (in "we" as in communism) use the following script (linux/bash, assuming 32bit x86):
-```
+For developing and debugging purpose we (in "we" as in communism) use the following script:
+```bash
 #!/bin/sh
 if [ ! $# -eq 3 ]; then
 	echo "Usage: $(basename $0) <arch> <bits> <warrior.asm>"
@@ -63,4 +63,4 @@ CMD="aei;aeim;waf $3 @ 100; aer PC=100; aer SP=SP+100qq;Vpp;s 100"
 radare2 -a "$1" -b "$2" -c "$CMD" malloc://1024
 
 ```
-With this you don't even need to understand anything about radare2 at all. You can step/debug it by pressing "s". Usage: Set the Filename of your warrior source code as parameter $1.
+With this you don't even need to understand anything about radare2 at all. You can step/debug it by pressing "s".
