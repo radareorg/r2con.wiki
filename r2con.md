@@ -59,7 +59,7 @@ if [ ! $# -eq 3 ]; then
 	exit 1
 fi
 
-CMD="aei;aeim;waf $3 @ 100; aer PC=100; aer SP=SP+100qq;Vpp;s 100"
+CMD="aei;aeim;s 100; waf $3|.; aer PC=100; aer SP=SP+100qq;Vpp;s 100"
 radare2 -a "$1" -b "$2" -c "$CMD" malloc://1024
 
 ```
